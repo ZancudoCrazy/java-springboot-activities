@@ -1,0 +1,108 @@
+body{
+    width: 100%;
+    margin: 0;
+    padding: 50px 0 50px 0;
+    display: inline-flex;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    .file-container{
+        margin: auto;
+        max-width: 600px;
+        .title-section{
+            .header{    
+                font-weight: bold;
+                padding: 10px 15px 10px 10px;
+            }
+
+            .body{
+                padding: 15px 0 15px 0;
+                
+            }
+        }
+
+
+        .file-information{
+            width: 100%;
+            display: inline-flex;
+            margin-bottom: 15px;
+            .left-section{
+                margin-right: auto;
+            }
+
+            .right-section{
+                margin-left: auto;
+            }
+
+            .file-information-box{
+                width: 200px;
+                .header{
+                    padding: 5px 0 5px 0;
+                    width: 100%
+                }
+                .body{
+                    height: 30px;
+                    p{
+                        font-size: 8px;
+                        margin: 0;
+                    }
+                }
+            }
+        }
+
+        .user-information-section{
+            margin-top: 15px;
+            display: block;
+            .row{
+                border: 1px solid #D2D2D2;
+                display: inline-flex;
+                width: 100%;
+                font-size: 10px;
+                .left-col{
+                    width: 30%;
+                    padding: 5px;
+                    border-right: 1px solid #D2D2D2;
+                }
+                .right-col{
+                    padding: 5px;
+                    width: 70%
+                }
+                p{
+                    margin: 0;
+                    padding: 1px;
+                }
+            }
+        }
+
+        .padding-1{
+            padding: 5px 0 5px 0;
+        }
+        .bg-black{
+            background-color: black;
+        }
+
+        .bg-gray{
+            background-color: #DFDFDF;
+        }
+
+        .show-border{
+            border: 1px solid #D2D2D2;
+        }
+
+        .text-center{
+            text-align: center;
+        }
+
+        .white{
+            color: white;
+        }
+
+        .text-sm{
+            font-size: 10px;
+        }
+
+        .text-md{
+            font-size: 14px;
+        }
+
+    }
+}
