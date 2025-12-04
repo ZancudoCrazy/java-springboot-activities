@@ -1,220 +1,71 @@
-<html  xmlns="http://www.w3.org/1999/xhtml" xmlns:th="https://www.thymeleaf.org">
+<html>
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title th:text="${title}"></title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
     <style>
-        body{
+        .bg{
             width: 100%;
-            margin: 0;
-            padding: 50px 0 50px 0;
-            display: inline-flex;
-            box-sizing: border-box;
-            font-family: "Open Sans", sans-serif;
-        }
-
-        .file-container{
-            margin: auto;
-            max-width: 600px;
-            
-        }
-
-        .header-f{    
-            font-weight: bold;
-            padding: 10px 15px 10px 10px;
-        }
-
-        .body-f{
-            padding: 15px 0 15px 0;
-            
-        }
-
-
-        .file-information{
-            width: 100%;
-            display: inline-flex;
-            margin-bottom: 15px;
-        }
-
-        
-        .left-section{
-            margin-right: auto;
-        }
-
-        .right-section{
-            margin-left: auto;
-        }
-
-        .file-information-box{
-            width: 200px;
-        }
-
-        .header{
-            padding: 5px 0 5px 0;
-            width: 100%
-        }
-        
-        .body{
-            height: 30px;
-        }
-        
-        p{
-            font-size: 8px;
-            margin: 0;
-        }
-
-        .user-information-section{
-            margin-top: 15px;
-            display: block;
-        }
-
-        .row{
-            border: 1px solid #D2D2D2;
-            display: inline-flex;
-            width: 100%;
-            font-size: 10px;
-        }
-
-        .left-col{
-            width: 30%;
-            padding: 5px;
-            border-right: 1px solid #D2D2D2;
-        }
-        .right-col{
-            padding: 5px;
-            width: 70%
-        }
-        .p-c{
-            margin: 0;
-            padding: 1px;
-        }
-
-        .padding-1{
-            padding: 5px 0 5px 0;
-        }
-        .bg-black{
-            background-color: black;
-        }
-
-        .bg-gray{
-            background-color: #DFDFDF;
-        }
-
-        .show-border{
-            border: 1px solid #D2D2D2;
         }
 
         .text-center{
             text-align: center;
         }
 
-        .white{
-            color: white;
+        .wd-100{
+            width: 100%;
         }
 
-        .text-sm{
-            font-size: 10px;
+        .wd-80{
+            width: 80%;
         }
 
-        .text-md{
-            font-size: 14px;
+        .horizontal-center{
+            margin-left: auto;
+            margin-right: auto;
         }
 
+        .border{
+            border: 1px solid #D2D2D2;
+        }
+
+        .table{
+            display: table;
+        }
+        
+        .col{ 
+            display: table-cell;
+        }
+
+        .row{
+            display: table-row;
+        }
     </style>
 </head>
 <body>
-    <div class="file-container">
-        <div class="title-section show-border">
-            <div class="bg-black white text-md header">
-                gob.mx
-            </div>
-            <div class="bg-gray text-center text-md body">
-                Instituto Mexicano del Seguro Social
-            </div>
-        </div>
-        <div class="text-center text-sm padding-1">
-            Asginacion de número de seguridad social
-        </div>
-        <div class="file-information">
-            <div class="left-section">
-                <div class="file-information-box text-center show-border">
-                    <div class="header-f bg-gray text-sm">Homoclave del trámite</div>
-                    <div class="body-f text-sm">IMSS-02-008</div>
-                </div>
-                <div class="file-information-box text-center show-border">
-                    <div class="header-f bg-gray text-sm">Homoclave del formato</div>
-                    <div class="body-f text-sm">FF-IMSS-013</div>
-                </div>
-            </div>
-            <div class="right-section">
-                <div class="file-information-box text-center show-border">
-                    <div class="header-f bg-gray text-sm">Folio</div>
-                    <div class="body-f text-sm">1267387391238483</div>
-                </div>
-                <div class="file-information-box text-center show-border">
-                    <div class="header-f bg-gray text-sm">Fecha de solicitud</div>
-                    <div class="body-f text-sm">
-                        19  /   06  /2023
-                       <p>DD   MM  AAA</p>
+    <div class="bg">
+        <div class="table horizontal-center wd-80 border">
+            <div class="col" style="width: 10%; height: 50px;">a</div>
+            <div class="col" style="width: 90%;">
+                <div class="table wd-100">
+                    <div class="row">
+                        <div class="col wd-100 text-center border">Some information</div>
                     </div>
-                </div>           
-            </div>
-        </div>
-        <div class="bg-gray text-center text-sm show-border padding-1">
-            El instituto Mexicano del seguro social hace constar que se recuperó lo siguiente
-        </div>
-        <div class="user-information-section">
-            <div class="row">
-                <div class="left-col text-sm">Número de securidad social:</div>
-                <div class="right-col text-sm">0112341234</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">CURP:</div>
-                <div class="right-col text-sm">SAAA971020HCSNQD03</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Nombre(s):</div>
-                <div class="right-col text-sm">ADRIAN</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Primer apellido:</div>
-                <div class="right-col text-sm">SANCHEZ</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Segundo apellido:</div>
-                <div class="right-col text-sm">AQUINO</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Sexo:</div>
-                <div class="right-col text-sm">Hombre</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Fecha de nacimiento:</div>
-                <div class="right-col text-sm">20/10/1997</div>
-            </div>
-            <div class="row">
-                <div class="left-col text-sm">Lugar de nacimiento</div>
-                <div class="right-col text-sm">CHIAPAS</div>
-            </div>
-            <div class="row">
-                <p class="p-c">Este Número de Seguridad Social es único, permanente e intransferible y se asigna para el control del registro de los trabajadores o sujetos de aseguramiento y sus
-                beneficiarios; las prestaciones en especie y en dinero se otorgarán cuando hayan cumplido con los requisitos previstos en la Ley del Seguro Social y sus Reglamentos;
-                la individualización de los recursos en las Administradoras de Fondos para el Retiro (AFORE) y el Instituto del Fondo Nacional de la Vivienda de los Trabajadores
-                (INFONAVIT) se efectuará durante el período en que se encuentre inscrito con un patrón.
-                <br/><br/>El trabajador se registrará en la U.M.F. asignada, de acuerdo a su domicilio cuando un patrón lo inscriba en el Instituto.
-                <br/> -------------------------------------------------------------------------Aviso de privacidad-------------------------------------------------------------------------
-                <br/>Los datos personales recabados serán protegidos, tratados e incorporados en el sistema de datos personales denominado Catálogo Nacional de Asegurados
-(CANASE) con fundamento en los artículos 22 de la Ley del Seguro Social, 13 fracciones IV y V, 18,19,20 y 21 de la Ley Federal de Transparencia y Acceso a la
-Información Pública Gubernamental, cuya finalidad es proteger, contener, ordenar y clasificar los datos de los patrones y asegurados. El CANASE está registrado en el
-Listado de Sistemas de Datos Personales ante el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (www.inai.org.mx), y
-será transmitido al INFONAVIT y a la CONSAR con la finalidad de que el asegurado haga valer su derecho de ejercicio de crédito de vivienda y disposición del Seguro
-de Retiro, además de otras prestaciones previstas en la Ley. La Unidad Administrativa responsable del Sistema de Datos Personales, es la Dirección de Incorporación
-y Recaudación en coordinación con la Dirección de Innovación y Desarrollo Tecnológico, ambas dependientes del IMSS; en su caso el interesado podrá ejercer los
-derechos de acceso y corrección en la Subdelegación de control que corresponde al domicilio del patrón o del asegurado. Lo anterior se informa en cumplimiento del
-decimoséptimo de los Lineamientos de Protección de Datos Personales, publicados en el Diario Oficial de la Federación el 30 de septiembre de 2005.
-                </p>
+                    <div class="row">
+                        <div class="col wd-100 text-center border">
+                            More information
+                        </div>
+                    </div>
+                    <div class="row ">
+                        <div class="col">
+                            <div class="table wd-100">
+                                <div class="row">
+                                    <div class="col text-center border" style="width: 12%;">Lorem Ipsum</div>
+                                    <div class="col text-center border" style="width: 13%;">Lorem Ipsum</div>
+                                    <div class="col text-center border" style="width: 40%;">Lorem Ipsum</div>
+                                    <div class="col text-center border" style="width: 35%">Lorem Ipsum</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
